@@ -1,0 +1,96 @@
+Python is a high-level, interpreted, and general-purpose programming
+language created by Guido van Rossum and first released in 1991. It is
+known for its simple syntax and readability, making it one of the best
+languages for beginners and professionals.
+
+Features
+
+-   Easy to learn and read
+-   Interpreted language
+-   Cross-platform
+-   Open source
+-   Large standard library
+-   Supports Object-Oriented Programming (OOP)
+-   Dynamically typed
+
+Applications
+
+-   Web Development (Django, Flask, FastAPI)
+-   Data Science
+-   Machine Learning & AI
+-   Deep Learning
+-   Automation & Scripting
+-   Cybersecurity
+-   Game Development
+-   Desktop Applications
+
+Installing Python
+
+1.  Download Python from https://python.org
+2.  Install it.
+3.  Verify installation: python –version
+
+First Program
+
+print(“Hello, World!”)
+
+Variables
+
+name = “Rudra” age = 22 cgpa = 9.16
+
+Data Types
+
+-   int
+-   float
+-   str
+-   bool
+-   list
+-   tuple
+-   set
+-   dict
+
+Input and Output
+
+name = input(“Enter your name:”) print(“Hello”, name)
+
+Operators
+
+-   Arithmetic
+-   Comparison
+-   Logical
+-   Assignment
+-   Membership
+-   Identity
+
+Control Statements
+
+-   if, elif, else
+-   for loop
+-   while loop
+-   break, continue, pass
+
+Functions
+
+def greet(name): return f”Hello {name}”
+
+Modules
+
+Examples: - math - random - os - datetime
+
+Package Manager
+
+pip install package_name
+
+Virtual Environment
+
+python -m venv .venv
+
+Activate (Windows): .venv
+
+Why Learn Python?
+
+Python is one of the most popular programming languages because it is
+simple, powerful, and widely used in AI, Machine Learning, Data Science,
+Web Development, Automation, and Retrieval-Augmented Generation (RAG).
+
+Happy Learning!

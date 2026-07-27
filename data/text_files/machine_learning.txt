@@ -1,0 +1,93 @@
+Machine Learning Introduction
+
+What is Machine Learning?
+
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that
+enables computers to learn patterns from data and make predictions or
+decisions without being explicitly programmed for every task.
+
+Why Machine Learning?
+
+-   Automates decision making
+-   Finds hidden patterns in data
+-   Improves predictions over time
+-   Powers modern AI applications
+
+Types of Machine Learning
+
+1. Supervised Learning
+
+Learns from labeled data. Examples: - House price prediction - Spam
+email detection Algorithms: - Linear Regression - Logistic Regression -
+Decision Trees - Random Forest - SVM - KNN
+
+2. Unsupervised Learning
+
+Finds patterns in unlabeled data. Examples: - Customer segmentation -
+Anomaly detection Algorithms: - K-Means - DBSCAN - PCA
+
+3. Reinforcement Learning
+
+An agent learns by interacting with an environment using rewards and
+penalties. Examples: - Robotics - Game playing - Self-driving systems
+
+Typical ML Workflow
+
+1.  Collect Data
+2.  Clean and Preprocess Data
+3.  Perform Exploratory Data Analysis (EDA)
+4.  Feature Engineering
+5.  Split into Train/Test Sets
+6.  Train the Model
+7.  Evaluate Performance
+8.  Tune Hyperparameters
+9.  Deploy the Model
+10. Monitor and Improve
+
+Common Python Libraries
+
+-   NumPy
+-   Pandas
+-   Matplotlib
+-   Scikit-learn
+-   TensorFlow
+-   PyTorch
+-   XGBoost
+
+Evaluation Metrics
+
+Classification: - Accuracy - Precision - Recall - F1-Score - ROC-AUC
+
+Regression: - MAE - MSE - RMSE - R² Score
+
+Common Applications
+
+-   Recommendation Systems
+-   Fraud Detection
+-   Medical Diagnosis
+-   Image Recognition
+-   Speech Recognition
+-   NLP
+-   Chatbots
+-   Autonomous Vehicles
+
+Difference Between AI, ML, and DL
+
+AI: Broad field of creating intelligent systems. ML: Subset of AI that
+learns from data. DL: Subset of ML using deep neural networks.
+
+From ML to Generative AI
+
+Machine Learning provides the foundation for: - Deep Learning - Natural
+Language Processing (NLP) - Large Language Models (LLMs) -
+Retrieval-Augmented Generation (RAG) - AI Agents
+
+Best Practices
+
+-   Use quality data.
+-   Avoid overfitting.
+-   Validate models properly.
+-   Track experiments.
+-   Deploy and monitor models.
+
+Happy Learning!
